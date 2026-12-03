@@ -83,6 +83,15 @@ The episode teaches two lessons. The most effective false stories are built on t
 
 Ukraine built myths of its own. Snake Island was one, born of an honest mistake. The Ghost of Kyiv was another: A fighter ace said to be shooting down Russian jets over the capital. [Official Ukrainian accounts promoted him](https://www.nbcnews.com/news/world/ukraine-admits-ghost-kyiv-isnt-real-wartime-myth-russia-rcna26867), and his tally grew from six kills to ten to forty. The most widely shared "footage" [came from a flight simulator game](https://www.gamebyte.com/ghost-of-kyiv-viral-video-was-taken-from-a-combat-flight-sim/). On April 30, [Ukraine's air force acknowledged that the Ghost was a legend](https://www.cbc.ca/1.6437895), a collective image of its pilots.
 
+
+<figure class="inline">
+  <picture>
+    <source type="image/webp" srcset="ghost-of-kyiv.webp">
+    <img src="ghost-of-kyiv.jpg" width="1280" height="905" loading="lazy" decoding="async" alt="Illustration titled The Ghost of Kyiv: a glowing Ukrainian MiG-29 climbs through clouds past Kyiv's Independence Monument as burning Russian jets fall around it.">
+  </picture>
+  <figcaption><a href="https://commons.wikimedia.org/wiki/File:Ghost_of_Kyiv_Art.jpg">Андрій Данкович / Andriy Dankovych</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption>
+</figure>
+
 These myths did their job. They gave a frightened country something to rally behind when it needed it most. But a myth carries a cost that comes due later. Each one that unraveled made skeptics more skeptical of the next Ukrainian claim, and by the time the war hardened into a stalemate, that skepticism had found a political home.
 
 ### Noise nobody planned

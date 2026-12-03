@@ -125,7 +125,11 @@ p { margin: 0 0 1.2rem; }
 
 /* Featured image: same width as the text column */
 .feature { margin: 0 0 2.8rem; }
-.feature figcaption { margin-top: .6rem; font-size: .8rem; color: var(--muted); }
+.feature figcaption, .post-body figcaption { margin-top: .6rem; font-size: .8rem; line-height: 1.45; color: var(--muted); }
+.post-body figure.inline { clear: both; margin: 2.2rem 0; }
+.post-body figure.inline img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--surface); }
+.post-body figcaption a { color: var(--muted); }
+.post-body figcaption a:hover { color: var(--accent); }
 .feature img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--surface); }
 
 /* Pull quotes */
