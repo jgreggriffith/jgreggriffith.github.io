@@ -34,7 +34,8 @@ Every post has one permanent identifier: its **slug**, the short name in its add
   (`blog/<slug>/feature-1200/2400`, .jpg and .webp, metadata stripped) and the 1200 × 630 share card
   `blog/<slug>/og.jpg`: the photo with the title and byline over a darkened left side, no label above the
   title. It re-renders the card whenever the image or the title changes. `card_text: right` in the front
-  matter moves the type to the right for images whose subject is on the left. See `tools/images.py`.
+  matter moves the type to the right for images whose subject is on the left; `card_text: inset` shows the
+  whole image uncropped beside the type (stamps, posters, documents). See `tools/images.py`.
   Without an image, the site's share image is used.
 
 Never rename a published slug. If one ever must change, keep the old folder with a page that

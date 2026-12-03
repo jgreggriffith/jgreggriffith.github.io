@@ -9,7 +9,9 @@ tools/build.py then, whenever the image, the title, or the card design changes:
      with the title and "Greg Griffith · greggriffith.com" set over it.
 
 Card rules (Greg, 2026-11-24): type over the image, no kicker above the title.
-Front matter `card_text: right` puts the type on the right for images whose subject is on the left.
+Front matter `card_text: right` puts the type on the right for images whose subject is on the left;
+`card_text: inset` shows the whole image, uncropped, on the right with the type beside it (for stamps,
+posters, documents and other images that shouldn't be cropped or covered).
 
 Needs Pillow; the card also needs Playwright and Chrome. If Playwright is missing, the build
 keeps the existing card and prints a note.
@@ -59,6 +61,22 @@ def prepare_feature(src, out_dir):
 def card_html(photo, title, side):
     f4 = (ROOT / "fonts" / "instrument-sans-latin-400-normal.woff2").as_uri()
     f5 = (ROOT / "fonts" / "instrument-sans-latin-500-normal.woff2").as_uri()
+    if side == "inset":
+        # For images that can't be cropped or covered (a stamp, a poster, a document): the whole image
+        # sits on the right against the site's dark background, and the type stands on its own at left.
+        return f"""<html><head><style>
+@font-face{{font-family:I;font-weight:400;src:url('{f4}')}}@font-face{{font-family:I;font-weight:500;src:url('{f5}')}}
+*{{margin:0;box-sizing:border-box}}
+.c{{width:1200px;height:630px;position:relative;overflow:hidden;font-family:I;color:#f2f3f5;background:#0e1013}}
+.img{{position:absolute;right:56px;top:50%;transform:translateY(-50%);max-width:640px;max-height:530px;
+     box-shadow:0 18px 50px rgba(0,0,0,.55)}}
+.t{{position:absolute;left:72px;top:0;bottom:0;width:400px;display:flex;flex-direction:column;justify-content:center}}
+.h{{font-size:60px;line-height:1.08;letter-spacing:-1.4px;margin:0 0 34px;font-weight:400}}
+.u{{font-size:24px;color:#aeb4bc}} .u b{{font-weight:500;color:#f2f3f5}}
+.bar{{width:48px;height:3px;background:#7fb0ff;margin-bottom:26px}}
+</style></head><body><div class=c><img class=img src="{photo.as_uri()}"><div class=t>
+<div class=h>{html.escape(title)}</div>
+<div class=bar></div><div class=u><b>Greg Griffith</b><br>greggriffith.com</div></div></div></body></html>"""
     direction = "90deg" if side == "left" else "270deg"
     pos = "left:72px" if side == "left" else "right:72px"
     return f"""<html><head><style>
@@ -106,7 +124,8 @@ def update(post):
     out = ROOT / "blog" / slug
     stamp_file = out / ".images.json"
     old = json.loads(stamp_file.read_text()) if stamp_file.exists() else {}
-    side = "right" if post.get("card_text", "left").strip().lower() == "right" else "left"
+    side = post.get("card_text", "left").strip().lower()
+    side = side if side in ("left", "right", "inset") else "left"
     new = {"source": sha(src), "title": post["title"], "side": side, "card": CARD_VERSION}
     changed = []
     if old.get("source") != new["source"] or not (out / "feature-2400.jpg").exists():
