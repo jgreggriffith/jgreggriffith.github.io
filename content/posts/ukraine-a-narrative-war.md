@@ -127,6 +127,4 @@ Most of these cases show tactics, not effects. Nobody can say how many soldiers 
 
 ## The stamp
 
-When Ukraine's postal service reissued the Snake Island stamp with the warship gone, it captured what narrative warfare does: It edits reality toward the story an audience needs. The stories that win aren't always the true ones. They're the ones built for their audience, and in 2022 Ukraine built better ones.
-
-While the war, for many, has faded from view, the narrative playbook hasn't. The next entries in this series follow it to the theaters where it's running now.
+When Ukraine's postal service reissued the Snake Island stamp with the warship gone, it captured what narrative warfare does: It edits reality toward the story an audience needs. The stories that win aren't always the true ones. They're the ones built for their audience, and in 2022 Ukraine built better ones. While the war, for many, has faded from view, the narrative playbook hasn't.
