@@ -30,7 +30,8 @@ Every post has one permanent identifier: its **slug**, the short name in its add
   `/blog/`, and rewrites `sitemap.xml` and the RSS feed `feed.xml`. It warns when a title runs past
   about 60 characters or a description past about 155, the lengths search results display. It plays the role of WordPress's database.
 - **Featured image and share card (optional):** put the original image at `content/images/<slug>.jpg`
-  (or .png/.webp) and add `image_alt: "…"` to the front matter. The build makes the web-sized copies
+  (or .png/.webp) and add `image_alt: "…"` to the front matter (plus `image_caption: "…"` for a credit or caption shown
+  under the image). The build makes the web-sized copies
   (`blog/<slug>/feature-1200/2400`, .jpg and .webp, metadata stripped) and the 1200 × 630 share card
   `blog/<slug>/og.jpg`: the photo with the title and byline over a darkened left side, no label above the
   title. It re-renders the card whenever the image or the title changes. `card_text: right` in the front

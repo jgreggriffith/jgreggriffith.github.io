@@ -125,6 +125,7 @@ p { margin: 0 0 1.2rem; }
 
 /* Featured image: same width as the text column */
 .feature { margin: 0 0 2.8rem; }
+.feature figcaption { margin-top: .6rem; font-size: .8rem; color: var(--muted); }
 .feature img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--surface); }
 
 /* Pull quotes */

@@ -273,13 +273,17 @@ def feature_html(p):
     if not p.get("image_alt"):
         sys.exit(f"{p['slug']}: a featured image needs image_alt in the front matter")
     sizes = "(min-width: 760px) 41rem, calc(100vw - 3rem)"
+    cap = ""
+    if p.get("image_caption"):  # optional credit or caption under the featured image
+        cap_html = markdown.markdown(p["image_caption"], extensions=["smarty"])[3:-4]
+        cap = f"\n        <figcaption>{cap_html}</figcaption>"
     return f"""
       <figure class="feature">
         <picture>
           <source type="image/webp" srcset="feature-1200.webp 1200w, feature-2400.webp 2400w" sizes="{sizes}">
           <img src="feature-1200.jpg" srcset="feature-1200.jpg 1200w, feature-2400.jpg 2400w" sizes="{sizes}"
                width="{p['fw']}" height="{p['fh']}" alt="{esc(p['image_alt'])}" fetchpriority="high" decoding="async">
-        </picture>
+        </picture>{cap}
       </figure>"""
 
 
