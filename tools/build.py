@@ -306,13 +306,26 @@ def share_row(p, url):
       </div>"""
 
 
-def list_items(posts, tag):
-    out = [f'<ol class="posts">']
+def list_items(posts, tag, thumbs=False):
+    """Post list. With thumbs=True, each post that has a featured image shows it at left."""
+    out = [f'<ol class="posts{" with-thumbs" if thumbs else ""}">']
     for p in posts:
-        out.append(f"""  <li>
-    <p class="meta"><time datetime="{p['date']}">{nice(p['d'])}</time> · {p['minutes']} min read</p>
-    <{tag}><a href="/blog/{p['slug']}/">{esc(p['title'])}</a></{tag}>
-    <p class="blurb">{esc(p['description'])}</p>
+        url = f"/blog/{p['slug']}/"
+        thumb = ""
+        if thumbs and (ROOT / "blog" / p["slug"] / "feature-480.jpg").exists():
+            thumb = f"""
+    <a class="thumb" href="{url}" tabindex="-1" aria-hidden="true">
+      <picture>
+        <source type="image/webp" srcset="{url}feature-480.webp 480w, {url}feature-1200.webp 1200w" sizes="10rem">
+        <img src="{url}feature-480.jpg" alt="" loading="lazy" decoding="async">
+      </picture>
+    </a>"""
+        out.append(f"""  <li>{thumb}
+    <div class="post-text">
+      <p class="meta"><time datetime="{p['date']}">{nice(p['d'])}</time> · {p['minutes']} min read</p>
+      <{tag}><a href="{url}">{esc(p['title'])}</a></{tag}>
+      <p class="blurb">{esc(p['description'])}</p>
+    </div>
   </li>""")
     out.append("</ol>")
     return "\n".join(out)
@@ -417,7 +430,7 @@ def main():
     replace_between(ROOT / "blog" / "index.html", "<!-- posts:start -->", "<!-- posts:end -->",
                     list_items(posts, "h2") if posts else empty)
     replace_between(ROOT / "index.html", "<!-- writing:start -->", "<!-- writing:end -->",
-                    list_items(posts[:HOME_COUNT], "h3") if posts else empty)
+                    list_items(posts[:HOME_COUNT], "h3", thumbs=True) if posts else empty)
     bi = ROOT / "blog" / "index.html"
     b = bi.read_text(encoding="utf-8")
     b = re.sub(r'  <script type="application/ld\+json">.*?</script>', lambda _: blog_ld(posts), b, count=1, flags=re.S)

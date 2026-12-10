@@ -52,7 +52,7 @@ def prepare_feature(src, out_dir):
         except Exception:
             pass
     out_dir.mkdir(parents=True, exist_ok=True)
-    for w in (1200, 2400):
+    for w in (480, 1200, 2400):  # 480 = list thumbnails
         r = im if im.width <= w else im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
         r.save(out_dir / f"feature-{w}.jpg", "JPEG", quality=82, optimize=True, progressive=True)
         r.save(out_dir / f"feature-{w}.webp", "WEBP", quality=80, method=6)
@@ -128,7 +128,8 @@ def update(post):
     side = side if side in ("left", "right", "inset") else "left"
     new = {"source": sha(src), "title": post["title"], "side": side, "card": CARD_VERSION}
     changed = []
-    if old.get("source") != new["source"] or not (out / "feature-2400.jpg").exists():
+    if (old.get("source") != new["source"] or not (out / "feature-2400.jpg").exists()
+            or not (out / "feature-480.webp").exists()):
         prepare_feature(src, out)
         changed.append("featured image")
     if changed or any(old.get(k) != new[k] for k in ("title", "side", "card")) or not (out / "og.jpg").exists():
