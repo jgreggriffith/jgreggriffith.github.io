@@ -51,11 +51,9 @@ When we mapped this narrative activity at EdgeTheory, Chinese state media were d
 
 Then there is the coalition. The opposition brought together people who agree on almost nothing else. On the left, the knee-jerk anti-corporate crowd, which has never needed much reason to oppose profit. On the right, a sort of neo-Luddite slice of the populist right that suspects, [not without reason](https://ctse.aei.org/who-benefits-from-ai-new-studies-offer-an-answer/), that the AI money will flow past them, to people with degrees and stock options in places they'll never live. Lower-income workers are already [more likely than upper-income workers to expect AI to shrink their job prospects](https://www.pewresearch.org/social-trends/2025/02/25/workers-views-of-ai-use-in-the-workplace/), 37 percent to 26. Worse, they seem to feel the money will be made on their turf. Someone else gets the fortune; they get the transmission lines, the water draw, and the hum, and the people making the decisions will never have to live with the consequences.
 
-Most of the people at those county meetings were neither. They were worried about their power bills and their water. But the two reflexive camps gave the campaign what it needed: An audience that didn't need to be persuaded, only pointed.
-
 {pull} An audience that didn't need to be persuaded, only pointed.
 
-One more term belongs in this equation. Some developers, investors, and officials responded by calling the whole backlash a foreign operation, funded by Chinese "dark money." When NPR looked into those claims, it found [little direct evidence](https://www.npr.org/2026/06/10/nx-s1-5844328/us-china-data-centers-foreign-influence) that China was paying local activists. That story served an interest too. If the opposition is foreign, it doesn't have to be answered. A company that accepts a convenient explanation in place of a true one will misread its own neighbors.
+Most of the people at those county meetings were neither. They were worried about their power bills and their water. But the two reflexive camps gave the campaign what it needed: An audience that didn't need to be persuaded, only pointed.
 
 ## The playbook left the battlefield
 
