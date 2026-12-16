@@ -78,7 +78,7 @@ The tools most companies use to watch their reputation were built for the algori
 
 Inside most organizations, the problem is split four ways. Communications sees the noise. Security sees the threat actors, if it looks. Legal sees the liability. Government affairs sees the regulators and the county commissioners. Each holds a piece, and each reports it up a different chain.
 
-The pieces only make sense together. A spike in angry posts means one thing on its own. It means something else when security knows that some of the accounts are part of a known network, and government affairs knows a permit vote is three weeks out. In most companies, nobody's job is to put those pieces on one table. The same is true in the public agencies that permit, power, and recruit these projects.
+The pieces may make sense on their own, but when they're put together the right way, they become real intelligence. A spike in angry posts means one thing on its own. It means something else when security knows that some of the accounts are part of a known network, and government affairs knows a permit vote is three weeks out. In most companies, nobody's job is to put those pieces on one table. The same is true in the public agencies that permit, power, and recruit these projects.
 
 ## Knowing which term you are
 
