@@ -2,6 +2,7 @@
 title: "Your Company Is Already in a Cognitive War"
 slug: your-company-is-already-in-a-cognitive-war
 date: 2026-12-16
+updated: 2026-12-16
 description: "Companies have learned to study the algorithm. Few know they're part of an equation. The fight over U.S. data centers shows what that means."
 keywords: "Cognitive warfare, Influence operations, Data centers, AI infrastructure, China, Corporate risk, Narrative intelligence"
 image_alt: "Glowing amber equations and mathematical symbols scattered across a dark background."
@@ -9,18 +10,18 @@ image_alt: "Glowing amber equations and mathematical symbols scattered across a 
 
 In March 2026, Gallup asked Americans a question it had never asked before: Would you favor or oppose a data center being built in your area? [Seventy-one percent said they would oppose it](https://news.gallup.com/poll/709772/americans-oppose-ai-data-centers-in-their-area.aspx), nearly half of them strongly. In the same survey, only 53 percent opposed a nuclear plant nearby. Majorities of Republicans and Democrats alike said no.
 
-The opposition wasn't just an opinion. [In the first quarter of 2026 alone](https://www.newsweek.com/data-center-projects-face-unprecedented-surge-in-blocks-and-delays-study-12240534), about $130 billion in data center projects were blocked or delayed, roughly as much as in all of 2025.
+The opposition was already costing money. [In the first quarter of 2026 alone](https://www.newsweek.com/data-center-projects-face-unprecedented-surge-in-blocks-and-delays-study-12240534), about $130 billion in data center projects were blocked or delayed, roughly as much as in all of 2025.
 
 Then, in June, OpenAI reported that it had [banned a cluster of ChatGPT accounts that likely originated in China](https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon). The accounts posed as Americans and generated posts and cartoons blaming data centers for rising electricity bills. OpenAI called it the "Data Center Bandwagon" campaign. In August, [X said it had found about 200 suspected Chinese accounts](https://www.axios.com/2026/08/28/china-ai-data-center-backlash-bots) pushing the same themes.
 
-Suppose you build data centers, or finance them, power them, or approve their permits. What were you looking at this year? A PR problem? A zoning fight? A utility rate case? An influence operation? It was all of those. It was also something most companies have never been told to look for.
+Suppose you build data centers, or finance them, power them, or approve their permits. What were you looking at this year? A PR problem? A zoning fight? A utility rate case? An influence operation? It was all of those, plus something most companies have never been told to look for.
 
 {teaser}
 For years, businesses have been told the algorithm matters, and they've learned to study it. Few have been told that they are also part of an equation. The algorithm decides what people see. The equation explains why they're seeing it: Who wants something, from whom, and where your company fits as one of the terms. Read it well, and it gives you your best clues about what to do.
 
 {pull} The algorithm decides what people see. The equation tells you who wants what from whom, and that's your best clue for what to do about it.
 
-That is what a cognitive war is: A contest not over which facts circulate, but over how people perceive something and what they decide because of it. Your company is already in one. The only question is whether you know which term you are.
+That is what a cognitive war is: A contest over how people see something, and what they decide to do about it. Your company is already in one. The only question is whether you know which term you are.
 
 ## You know about the algorithm, now meet the equation
 
@@ -30,7 +31,7 @@ A company can sit in that equation in three ways.
 
 It can be the **target**: The story is meant to hurt the company itself. In 2022, Mandiant documented a pro-China network it calls Dragonbridge [running fake accounts that posed as Texas residents](https://cloud.google.com/blog/topics/threat-intelligence/dragonbridge-targets-rare-earths-mining-companies). They protested a rare earths processing plant that Lynas, an Australian company, planned to build there under a Pentagon agreement. The accounts warned of radioactive contamination and called for demonstrations. China dominates rare earths processing, and Lynas was a competitor. One defense publication called it ["weaponized NIMBYism."](https://www.nextgov.com/cybersecurity/2022/06/chinas-disinformation-warriors-may-be-coming-your-company/368811/)
 
-It can be the **lever**: The story works on the company's customers, employees, regulators, or neighbors, and moves them in a direction someone else wants. The company is how the force gets applied, not the point of the exercise.
+It can be the **lever**: Someone uses the company to work on its customers, employees, regulators, or neighbors, and to move them where that someone wants them to go. The company is just the handle.
 
 It can be a **prop**: The company is scenery in a fight about something else. Its name, its logo, or its plant shows up in a story whose real subject is a government, a policy, or an election.
 
@@ -38,13 +39,13 @@ Most companies, most of the time, never learn which one they were. They see the 
 
 ## The data center equation
 
-Start with who stands to gain. Over the past two years, the AI race between the U.S. and China has tightened, and the stakes have climbed with it. Stanford's 2026 AI Index found [the top U.S. model ahead by just 2.7 percent in March](https://www.meritalk.com/?p=206466), after the two countries had traded the lead several times since early 2025. When the models are that close, the advantage shifts to what sits underneath them: The chips, the power, and the buildings that hold them. That is where America's lead is widest. The best U.S. chips are [roughly five times as powerful as China's best](https://www.crnasia.com/news/2026/artificial-intelligence/china-s-ai-surge-is-pushing-us-firms-to-move-faster), by one estimate, and American companies plan to spend [about $610 billion on AI infrastructure this year alone](https://www.aberdeeninvestments.com/en-us/investor/insights-and-research/whos-winning-the-ai-race). The tighter the race, the more each of those buildings matters. China doesn't have to win that race. It only needs America to slow down.
+Start with who stands to gain. Over the past two years, the AI race between the U.S. and China has tightened, and the stakes have climbed with it. Stanford's 2026 AI Index found [the top U.S. model ahead by just 2.7 percent in March](https://www.meritalk.com/?p=206466), after the two countries had traded the lead several times since early 2025. When the models are that close, the advantage shifts to what sits underneath them: The chips, the power, and the buildings that hold them. That is where America's lead is widest. The best U.S. chips are [roughly five times as powerful as China's best](https://www.crnasia.com/news/2026/artificial-intelligence/china-s-ai-surge-is-pushing-us-firms-to-move-faster), by one estimate, and American companies plan to spend [about $610 billion on AI infrastructure this year alone](https://www.aberdeeninvestments.com/en-us/investor/insights-and-research/whos-winning-the-ai-race). The tighter the race, the more each of those buildings matters. China can close the gap just by getting America to slow down.
 
-{pull} China doesn't have to win that race. It only needs America to slow down.
+{pull} China can close the gap just by getting America to slow down.
 
 Now look at the timing. The Data Center Bandwagon accounts were active over the winter of 2025–26. The race was tightening, the money at stake was climbing, and opposition was going from a steady build to a surge. OpenAI traced the accounts to [what was likely a private Chinese technology firm working for provincial government clients](https://thenextweb.com/news/openai-china-data-center-influence-campaign). They paired their own cartoons with links to legitimate news about grid capacity auctions, so the real story carried the fake voices along with it.
 
-But the campaign didn't create the opposition. [Some $64 billion in projects had already been blocked or delayed](https://fastcompany.com/91444129) between 2023 and early 2025, before any of this activity was reported. OpenAI found [no evidence that the operation had any meaningful influence](https://www.aljazeera.com/amp/economy/2026/6/11/openai-says-china-based-actors-stoking-opposition-to-ai-data-centres). The more accurate picture is harder to dismiss than a conspiracy would be. A wave was already building, and someone with a clear interest in its success showed up to ride it, just as the stakes of slowing America's buildout were at their highest.
+But the opposition was there first. [Some $64 billion in projects had already been blocked or delayed](https://fastcompany.com/91444129) between 2023 and early 2025, before any of this activity was reported. OpenAI found [no evidence that the operation had any meaningful influence](https://www.aljazeera.com/amp/economy/2026/6/11/openai-says-china-based-actors-stoking-opposition-to-ai-data-centres). The real story is harder to wave away than a conspiracy. A wave was already building, and someone with a clear interest in its success showed up to ride it, just as the stakes of slowing America's buildout were at their highest.
 
 When we mapped this conversation at EdgeTheory, Chinese state media were doing something else entirely. CGTN, China Daily, and Xinhua were celebrating China's own data center buildout as strategic, green, and a model for the world. That is the equation working on two audiences at once: Confidence at home, friction abroad.
 
@@ -73,7 +74,7 @@ Who is on the other side of the equation? Sometimes a state, pursuing advantage 
 
 A cognitive war rarely announces itself. It arrives with familiar labels: A PR crisis, a wave of customer complaints, local opposition, a bad news cycle. Each label points to a familiar team and a familiar playbook, and each one hides the question that matters most: Who wants this, and what do they want people to do?
 
-The tools most companies use to watch their reputation were built for the algorithm. They count mentions and score sentiment. They can tell you that people are angry, how many, and on which platform. They can't tell you who wanted them angry, whether the anger spread on its own or was carried, or what decision it is meant to move. A sentiment dashboard would have shown the data center industry a rising red line in early 2026. It would not have shown the equation.
+The tools most companies use to watch their reputation were built for the algorithm. They count mentions and score sentiment. They can tell you that people are angry, how many, and on which platform. They can't tell you who wanted them angry, whether the anger spread on its own or was carried, or what decision it is meant to move. A sentiment dashboard would have shown the data center industry a rising red line in early 2026, and nothing about who was drawing it.
 
 ## Nobody owns the whole equation
 
@@ -83,7 +84,7 @@ The pieces only make sense together. A spike in angry posts means one thing on i
 
 ## Knowing which term you are
 
-Treating this as contested ground doesn't require a war room. It requires a few habits that most organizations don't yet have.
+Treating this as contested ground takes a few habits that most organizations don't yet have.
 
 **Know your stakes and your audiences before the fight starts.** Who has to say yes for your next project to happen: A county commission, a utility board, a set of customers, a few large investors? Those are the people a competitor or adversary will work on. You should know them at least as well as the other side does.
 
@@ -91,12 +92,12 @@ Treating this as contested ground doesn't require a war room. It requires a few 
 
 {pull} You can ignore the algorithm and still exist. You can't opt out of the equation.
 
-**Treat shared amplification as a lead, not proof.** When many accounts push the same story at once, it may be coordination. It may also be a lot of people reading the same headline. The difference matters. Calling organic opposition an influence operation is a fast way to lose the neighbors you need.
+**Treat shared amplification as a lead, not proof.** When many accounts push the same story at once, it may be coordination. It may also be a lot of people reading the same headline. Calling organic opposition an influence operation is a fast way to lose the neighbors you need.
 
 **Pre-bunk the claims you can see coming.** If your project will use water, say how much, where it comes from, and what happens in a drought, before someone else says it for you, with worse numbers.
 
 **Decide when not to respond.** Some stories die faster if no one feeds them. Knowing which ones is part of knowing the equation.
 
-None of this is exotic. At EdgeTheory, the hardest part for the organizations we work with is rarely the capability. It's the habit: Getting into the routine of asking who is telling a story about them, to whom, and why, before the story is already doing its work.
+None of this is exotic. At EdgeTheory, what the organizations we work with struggle with most is the habit: Getting into the routine of asking who is telling a story about them, to whom, and why, before the story is already doing its work.
 
 You can ignore the algorithm and still exist. You can't opt out of the equation. Someone, somewhere, already has your company in theirs. The only choice left to you is whether you know which term you are.
