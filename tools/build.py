@@ -431,7 +431,7 @@ def main():
         (out / "index.html").write_text(post_page(p), encoding="utf-8")
     empty = '<p class="empty">The first essays are on their way.</p>'
     replace_between(ROOT / "blog" / "index.html", "<!-- posts:start -->", "<!-- posts:end -->",
-                    list_items(posts, "h2") if posts else empty)
+                    list_items(posts, "h2", thumbs=True) if posts else empty)
     replace_between(ROOT / "index.html", "<!-- writing:start -->", "<!-- writing:end -->",
                     list_items(posts[:HOME_COUNT], "h3", thumbs=True) if posts else empty)
     bi = ROOT / "blog" / "index.html"

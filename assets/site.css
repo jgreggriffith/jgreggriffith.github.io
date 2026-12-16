@@ -199,3 +199,15 @@ footer a { color: var(--accent); }
 /* Small author photo at the end of posts */
 .author:has(.author-photo) { display: flex; gap: 1.1rem; align-items: center; }
 .author-photo { flex: none; width: 4rem; height: 4rem; border-radius: 50%; object-fit: cover; }
+
+/* Photo beside the title on the /blog/ page */
+.page-head { display: flex; gap: 1.75rem; align-items: center; margin-bottom: 3rem; }
+.page-head .photo { flex: none; width: 7rem; height: 7rem; border-radius: 50%; object-fit: cover; }
+.page-head .intro { margin-bottom: 0; }
+@media (max-width: 560px) {
+  .page-head { display: block; }
+  .page-head .photo { display: block; width: 5rem; height: 5rem; margin: 0 0 1.25rem; }
+}
+.page-head .page-title { margin-top: 0; }
+.page-head { margin-top: 3.5rem; }
+@media (max-width: 560px) { .page-head { margin-top: 2rem; } }
