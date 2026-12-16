@@ -60,7 +60,7 @@ Then there is the coalition. The opposition brought together people who agree on
 
 {pull} An audience that didn't need to be persuaded, only pointed.
 
-Most of the people at those county meetings were neither. They were worried about their power bills and their water. But the two reflexive camps gave the campaign what it needed: An audience that didn't need to be persuaded, only pointed.
+Many of the people at those county meetings were neither. They were worried about their power bills and their water. But the two reflexive camps gave the campaign what it needed: An audience that didn't need to be persuaded, only pointed.
 
 ## The playbook left the battlefield
 
