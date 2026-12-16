@@ -21,7 +21,7 @@ For years, businesses have been told the algorithm matters, and they've learned 
 
 {pull} The algorithm decides what people see. The equation tells you who wants what from whom, and that's your best clue for what to do about it.
 
-That is what a cognitive war is: A contest over how people see something, and what they decide to do about it. Your company is already in one. The only question is whether you know which term you are.
+That is what a cognitive war is: A contest over how people see something, and what they decide to do about it. Your company is already in one. The only question is whether you understand which part of the equation you are.
 
 ## You know about the algorithm, now meet the equation
 
