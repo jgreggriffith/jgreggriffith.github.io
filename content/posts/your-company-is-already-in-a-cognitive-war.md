@@ -8,6 +8,13 @@ keywords: "Cognitive warfare, Influence operations, Data centers, AI infrastruct
 image_alt: "Glowing amber equations and mathematical symbols scattered across a dark background."
 ---
 
+## BLUF
+
+- In 2026, opposition to U.S. data centers surged, and accounts traced to China moved in to ride the wave.
+- Companies have learned to study the algorithm. Few realize they're also part of an equation, where someone wants something from someone, and the company is one of the terms.
+- The three roles a company can play (target, lever, or prop), and why most never find out which one they were.
+- Why reputation dashboards miss it, why nobody inside the organization owns it, and the habits that help.
+
 In March 2026, Gallup asked Americans a question it had never asked before: Would you favor or oppose a data center being built in your area? [Seventy-one percent said they would oppose it](https://news.gallup.com/poll/709772/americans-oppose-ai-data-centers-in-their-area.aspx), nearly half of them strongly. In the same survey, only 53 percent opposed a nuclear plant nearby. Majorities of Republicans and Democrats alike said no.
 
 The opposition was already costing money. [In the first quarter of 2026 alone](https://www.newsweek.com/data-center-projects-face-unprecedented-surge-in-blocks-and-delays-study-12240534), about $130 billion in data center projects were blocked or delayed, roughly as much as in all of 2025.

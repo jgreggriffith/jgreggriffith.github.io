@@ -7,6 +7,14 @@ image_alt: "A man in a tweed jacket whose head is a rusted birdcage, its door op
 keywords: "Narrative intelligence, Intelligence analysis, AI agents, Model Context Protocol, Analytic tradecraft, User interface design"
 description: "AI agents and MCP are freeing analysts from clumsy interfaces. But the structure those screens provided doesn't vanish. It moves onto the analyst."
 ---
+
+## BLUF
+
+- AI assistants and MCP are freeing intelligence analysts from clumsy software screens, and the freedom is real.
+- The structure those screens supplied, from workflow to sourcing discipline, now lands on the analyst.
+- The shift could open a new age of insight, or scatter analysis into a Babel of fragments no commander can use.
+- Why the old interfaces were tradecraft in disguise, and what builders and trainers should do about it now.
+
 Picture an analyst at two in the morning. A crisis broke six hours ago, and the fight over what it means began minutes later. Several narrative campaigns are now maneuvering for the same ground: One probing for a weak flank in allied opinion, another laying down cover for a move that hasn't happened yet, a third trying to pin a government in place until the window to respond has closed. His commander wants a picture of that battlespace by dawn. He has the data. What he doesn't have is a screen that will show it the way tonight's question demands. The filters were built for a different mission. The map won't overlay what he needs. The export takes four clicks and a prayer. So he does what many analysts have gotten used to doing: Pulls everything into a spreadsheet and builds the answer by hand.
 
 Anyone who has worked with intelligence software knows that scene. Too many of these interfaces are aesthetically unpleasant and organizationally clumsy. Often, they work against the people using them, because what those users need changes with every mission, every controversy, every crisis.

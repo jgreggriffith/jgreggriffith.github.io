@@ -9,6 +9,13 @@ image_alt: "A 2022 Ukrainian postage stamp: a soldier on a sandy shore raises a 
 image_caption: "Ukrposhta stamp, 2022. Design: Boris Groh."
 ---
 
+## BLUF
+
+- Nearly five years on, the narrative fight in the war's first months is still one of the best case studies in how stories become weapons.
+- Seven techniques from spring 2022, from AI-transcribed intercepts and persuasion aimed at one soldier's phone to deepfakes, "pre-accusation" and the biolab story.
+- Why even the myths that worked carried a price, and how the war became a marker of American political identity.
+- What to watch as negotiators talk, and where the same playbook is running now.
+
 On the first day of the invasion, a Russian warship radioed the Ukrainian border guards on Snake Island, a speck of rock in the Black Sea, and told them to surrender. One of them answered with five words that became a national motto: "Russian warship, go fuck yourself."
 
 That night, [President Zelensky announced that the island's defenders had died](https://www.npr.org/2022/02/25/1083213601/russian-warship-tells-ukrainian-soldiers-to-surrender-they-profanely-refuse) and would be named Heroes of Ukraine. Days later, [Ukraine's navy confirmed they were alive](https://globalnews.ca/news/8646411/ukrainian-guards-russian-warship-snake-island), taken prisoner after running out of ammunition. The news came courtesy of Russian state media, which put them on camera.

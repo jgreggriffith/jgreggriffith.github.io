@@ -214,3 +214,8 @@ footer a { color: var(--accent); }
 /* Small photo beside the name in the header on posts */
 .mast .word:has(.word-photo) { display: inline-flex; align-items: center; gap: .6rem; }
 .word-photo { width: 1.9rem; height: 1.9rem; border-radius: 50%; object-fit: cover; }
+/* BLUF summary panel at the top of posts */
+.post-body .bluf { clear: both; margin: 0 0 2.4rem; padding: 1.1rem 1.4rem 1.2rem; border: 1px solid var(--faint); border-left: 3px solid var(--accent); border-radius: 4px; }
+.post-body .bluf h2 { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; }
+.post-body .bluf ul { margin: 0; padding-left: 1.1rem; }
+.post-body .bluf li { margin: .4rem 0; }

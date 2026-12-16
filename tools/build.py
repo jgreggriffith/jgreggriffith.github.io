@@ -80,6 +80,10 @@ def render_body(body_md, url=""):
         inner = inner.replace("<p>", '<p aria-hidden="true">', 1)
         html_out = html_out.replace(f"<p>PULLQUOTE{i}</p>", f"""<aside class="pull {side}">{inner}
 <div class="pull-foot"><span class="pull-rule"></span><a class="pull-share share-popup" href="{esc(share)}" target="_blank" rel="noopener" aria-label="Share this quote on LinkedIn">Share</a></div></aside>""")
+    # A "## BLUF" heading and the list under it become a summary panel at the top of the post.
+    html_out = re.sub(r"<h2>BLUF</h2>\s*(<ul>.*?</ul>)",
+                      r'<section class="bluf" aria-label="Bottom line up front"><h2>BLUF</h2>\n\1</section>',
+                      html_out, count=1, flags=re.S)
     return html_out
 
 
