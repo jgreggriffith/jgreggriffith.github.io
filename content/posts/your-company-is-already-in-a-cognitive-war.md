@@ -25,7 +25,7 @@ That is what a cognitive war is: A contest over how people see something, and wh
 
 ## You know about the algorithm, now meet the equation
 
-Every cognitive war has the same basic shape. Someone on one side wants something from people on the other: A belief, a purchase, a vote, a permit denied, a contract withdrawn. Everything else (the posts, the cartoons, the op-eds, the protest signs) is how they try to get it.
+Most cognitive wars have the same basic shape. Someone on one side wants something from people on the other: A belief, a purchase, a vote, a permit denied, a contract withdrawn. Everything else (the posts, the cartoons, the op-eds, the protest signs) is how they try to get it.
 
 A company can sit in that equation in three ways.
 
