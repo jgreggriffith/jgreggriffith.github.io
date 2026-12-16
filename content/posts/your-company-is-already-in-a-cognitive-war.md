@@ -66,7 +66,7 @@ None of these techniques is new. In [Ukraine: A Narrative War](https://greggriff
 
 What has changed is the cost. Generating a thousand plausible posts in the voice of a worried American used to take a building full of people. The Data Center Bandwagon operators did it with a chatbot, writing their instructions in Chinese and asking for the output in English.
 
-Who is on the other side of the equation? Sometimes a state, pursuing advantage in minerals, energy, aerospace, or AI. Sometimes activists and campaigners, from every direction. Sometimes competitors and market players who gain when your project stalls or your stock dips. And sometimes nobody with a plan at all: Engagement farmers who push whatever makes people angry, because angry people click. They often push the same story. That is why a story's spread tells you little about who started it, or why.
+Who is on the other side of the equation? Sometimes a state, pursuing advantage in minerals, energy, aerospace, or AI. Sometimes activists and campaigners, from every direction. Sometimes competitors and market players who gain when your project stalls or your stock dips. And sometimes nobody with a plan at all: Engagement farmers who push whatever makes people angry, because angry people click.
 
 ## Why it doesn't look like war
 
