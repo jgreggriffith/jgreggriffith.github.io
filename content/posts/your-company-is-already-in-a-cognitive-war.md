@@ -79,6 +79,13 @@ Who is on the other side of the equation? Sometimes a state, pursuing advantage 
 
 A cognitive war rarely announces itself. It arrives with familiar labels: A PR crisis, a wave of customer complaints, local opposition, a bad news cycle. Each label points to a familiar team and a familiar playbook, and each one hides the question that matters most: Who wants this, and what do they want people to do?
 
+<figure class="inline">
+  <picture>
+    <source type="image/webp" srcset="war-in-the-mind.webp">
+    <img src="war-in-the-mind.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="A woman's head in profile, cracked open like a shell, with two small sword-wielding warriors fighting inside it amid glowing fractures and flying fragments.">
+  </picture>
+</figure>
+
 The tools most companies use to watch their reputation were built for the algorithm. They count mentions and score sentiment. They can tell you that people are angry, how many, and on which platform. They can't tell you who wanted them angry, whether the anger spread on its own or was carried, or what decision it is meant to move. A sentiment dashboard would have shown the data center industry a rising red line in early 2026, and nothing about who was drawing it.
 
 ## Nobody owns the whole equation
