@@ -182,3 +182,20 @@ footer a { color: var(--accent); }
   .mast nav { gap: 0 1.1rem; }
 }
 @media (prefers-reduced-motion: reduce) { body, .theme-toggle .dot { transition: none; } }
+
+/* Headshot: beside the name on the home page, stacked on phones */
+.hero:has(.photo) { display: grid; grid-template-columns: auto 1fr; gap: 0 2rem; align-items: center; }
+.hero .photo { grid-row: 1 / 3; width: 9rem; height: 9rem; border-radius: 50%; object-fit: cover; }
+.hero:has(.photo) .kicker { align-self: end; margin-bottom: .4rem; }
+.hero:has(.photo) h1 { align-self: start; margin-bottom: 0; }
+.hero:has(.photo) .lede, .hero:has(.photo) .profiles { grid-column: 1 / -1; }
+.hero:has(.photo) .lede { margin-top: 2rem; }
+@media (max-width: 640px) {
+  .hero:has(.photo) { display: block; }
+  .hero .photo { display: block; width: 6.5rem; height: 6.5rem; margin: 0 0 1.5rem; }
+  .hero:has(.photo) h1 { margin-bottom: 1.5rem; }
+  .hero:has(.photo) .lede { margin-top: 0; }
+}
+/* Small author photo at the end of posts */
+.author:has(.author-photo) { display: flex; gap: 1.1rem; align-items: center; }
+.author-photo { flex: none; width: 4rem; height: 4rem; border-radius: 50%; object-fit: cover; }

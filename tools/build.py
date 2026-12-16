@@ -38,6 +38,8 @@ PERSON = {
     "@id": f"{SITE}/#person",
     "name": "Greg Griffith",
     "url": f"{SITE}/",
+    "image": {"@type": "ImageObject", "url": f"{SITE}/assets/greg-griffith-headshot.jpg", "width": 298, "height": 298,
+              "caption": "Greg Griffith, co-founder and Chief Product Officer of EdgeTheory"},
     "jobTitle": "Chief Product Officer",
     "description": AUTHOR_LINE,
     "worksFor": {"@type": "Organization", "@id": "https://edgetheory.com/", "name": "EdgeTheory", "url": "https://edgetheory.com/"},
@@ -248,6 +250,7 @@ def post_page(p):
       </div>
 {share_row(p, url)}
       <aside class="author">
+        <img class="author-photo" src="/assets/greg-griffith-headshot-160.jpg" alt="Greg Griffith" width="80" height="80" loading="lazy" decoding="async">
         <p>{esc(AUTHOR_LINE)}</p>
       </aside>
     </article>
