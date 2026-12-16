@@ -112,4 +112,4 @@ Treating this as contested ground takes a few habits that most organizations don
 
 None of this is exotic. At EdgeTheory, what the organizations we work with struggle with most is the habit: Getting into the routine of asking who is telling a story about them, to whom, and why, before the story is already doing its work.
 
-You can ignore the algorithm and still exist. You can't opt out of the equation. Someone, somewhere, already has your company in theirs. The only choice left to you is whether you know which term you are.
+You can ignore the algorithm and still exist. You can't opt out of the equation. Someone, somewhere, already has your company in theirs. Your challenge now is to figure out where in those equations you are.
