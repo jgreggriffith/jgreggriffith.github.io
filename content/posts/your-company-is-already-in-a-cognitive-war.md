@@ -17,7 +17,7 @@ Then, in June, OpenAI reported that it had [banned a cluster of ChatGPT accounts
 Suppose you build data centers, or finance them, power them, or approve their permits. What were you looking at this year? A PR problem? A zoning fight? A utility rate case? An influence operation? It was all of those, plus something most companies have never been told to look for.
 
 {teaser}
-For years, businesses have been told the algorithm matters, and they've learned to study it. Few have been told that they are also part of an equation. The algorithm decides what people see. The equation explains why they're seeing it: Who wants something, from whom, and where your company fits as one of the terms. Read it well, and it gives you your best clues about what to do.
+For years, businesses have been told the algorithm matters, and they've learned to study it. Few have been told that they are also part of an equation. The algorithm decides what people see. The equation explains why they're seeing it: Who wants something, from whom, and where your company fits as one of the terms. Understand the equation, and it gives you your best clues about what to do.
 
 {pull} The algorithm decides what people see. The equation tells you who wants what from whom, and that's your best clue for what to do about it.
 
