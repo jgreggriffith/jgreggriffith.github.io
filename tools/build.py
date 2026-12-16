@@ -146,7 +146,7 @@ HEAD_COMMON = """  <script>try{if(localStorage.getItem("theme")==="light")docume
 
 MAST = """  <header class="mast">
     <div class="mast-in">
-      <a class="word" href="/">Greg Griffith</a>
+      <a class="word" href="/"><img class="word-photo" src="/assets/greg-griffith-headshot-160.jpg" alt="" width="80" height="80">Greg Griffith</a>
       <nav aria-label="Site">
         <a href="/#about">About</a>
         <a href="/blog/">Writing</a>

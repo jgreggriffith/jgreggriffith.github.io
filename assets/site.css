@@ -211,3 +211,6 @@ footer a { color: var(--accent); }
 .page-head .page-title { margin-top: 0; }
 .page-head { margin-top: 3.5rem; }
 @media (max-width: 560px) { .page-head { margin-top: 2rem; } }
+/* Small photo beside the name in the header on posts */
+.mast .word:has(.word-photo) { display: inline-flex; align-items: center; gap: .6rem; }
+.word-photo { width: 1.9rem; height: 1.9rem; border-radius: 50%; object-fit: cover; }
